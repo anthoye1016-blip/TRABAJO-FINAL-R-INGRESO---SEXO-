@@ -4,7 +4,6 @@
 # Fuente: INEI - ENAHO 2024, módulo 500 (Empleo e Ingresos)
 # ============================================================
 
-# Instalar UNA SOLA VEZ desde la consola (no dentro del script):
 install.packages(c("haven", "dplyr", "ggplot2", "stringr", "scales", "GGally"))
 
 library(haven); library(dplyr); library(ggplot2)
